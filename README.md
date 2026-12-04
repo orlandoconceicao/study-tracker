@@ -6,8 +6,7 @@ O repositório demonstra principalmente competências de desenvolvimento backend
 
 ## Projeto online
 
-- [Frontend](https://study-tracker-frontend-eta.vercel.app/)
-- [Backend](https://study-tracker-backend-five.vercel.app/)
+- [Site](https://study-tracker-frontend-eta.vercel.app/)
 
 ## Sobre o projeto
 
